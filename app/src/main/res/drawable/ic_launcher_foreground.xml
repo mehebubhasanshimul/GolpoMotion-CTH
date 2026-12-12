@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- film frame -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.16"
+        android:pathData="M24,30 h60 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:fillColor="#00000000"
+        android:pathData="M24,30 h60 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z"/>
+    <!-- play triangle -->
+    <path android:fillColor="#F5B544"
+        android:pathData="M47,42 L70,54 L47,66 Z"/>
+    <!-- wing -->
+    <path android:fillColor="#7ED6C5"
+        android:pathData="M30,84 Q44,70 62,72 Q50,78 46,84 Q58,80 66,84 Q48,92 30,84 Z"/>
+</vector>
