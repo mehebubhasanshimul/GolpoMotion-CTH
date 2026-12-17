@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GolpoMotion CTH PRO v3 — বাংলাদেশ সংস্করণ | বাংলা গল্প থেকে কার্টুন ভিডিও</title>
+<title>GolpoMotion CTH PRO v3.1 — বাংলাদেশ সংস্করণ | বাংলা গল্প থেকে কার্টুন ভিডিও</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0b0e1a;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f2f4ff;--mut:#9aa3c7;--acc:#ffb347;--acc2:#ff6b9d;--grn:#3ddc97;--red:#ff5470}
@@ -79,7 +79,7 @@ footer b{color:var(--txt)}
 <header>
   <div>
     <div class="logo"><span class="clap">🎬</span> Golpo<span>Motion</span> CTH <sup>PRO</sup></div>
-    <div class="tag" data-bn="বাংলাদেশ সংস্করণ v3 — সব ফ্রি, কোনো লক নেই • হাজার হাজার চরিত্র বানাও • ২৮টি বাংলাদেশি দৃশ্য • ১৫টি তৈরি গল্প • মাল্টি-সিন • 3D-স্টাইল • 1080p Full HD" data-en="Bangladesh Edition v3 — everything free • create thousands of characters • 28 Bangladesh scenes • 15 ready stories • multi-scene • 3D-style • 1080p Full HD"></div>
+    <div class="tag" data-bn="বাংলাদেশ সংস্করণ v3 — সব ফ্রি, কোনো লক নেই • হাজার হাজার চরিত্র বানাও • ২৮টি বাংলাদেশি দৃশ্য • ১৮টি তৈরি গল্প • মাল্টি-সিন • 3D-স্টাইল • 1080p Full HD" data-en="Bangladesh Edition v3 — everything free • create thousands of characters • 28 Bangladesh scenes • 18 ready stories • multi-scene • 3D-style • 1080p Full HD"></div>
   </div>
   <button class="ghost" id="langBtn">EN</button>
 </header>
@@ -282,7 +282,7 @@ footer b{color:var(--txt)}
   <div class="row" id="freeSoundLinks" style="margin-top:8px"></div>
   <p class="note" style="margin-top:8px" data-bn="এই সাইটগুলো থেকে ফ্রি/CC0 সাউন্ড ডাউনলোড করে উপরে আপলোড করলেই তোমার ভিডিওতে ব্যবহার হবে। অ্যাপের ভেতরে ৭৮টা সাউন্ড কোড দিয়েই তৈরি — কোনো কপিরাইট করা অডিও বান্ডল করা হয়নি।" data-en="Download free/CC0 sounds from these sites and upload above to use them in your video. 78 sounds are synthesized in-app — no copyrighted audio is bundled."></p>
 </div>
-<footer>Developer: <b>MEHEBUB HASAN SHIMUL</b> • GolpoMotion CTH PRO v3 বাংলাদেশ সংস্করণ • Cyber Team Help</footer>
+<footer>Developer: <b>MEHEBUB HASAN SHIMUL</b> • GolpoMotion CTH PRO v3.1 বাংলাদেশ সংস্করণ • Cyber Team Help</footer>
 </div>
 
 <script>
@@ -2099,7 +2099,7 @@ function frame(now){
 
 /* ===== injected v3-data.fragment.js ===== */
 // GolpoMotion CTH PRO v3 — data fragment (injected into existing script)
-// 18 generic profession presets + 15 ready Bangla story templates.
+// 18 generic profession presets + 18 ready Bangla story templates.
 // All characters are generic/fictional — no real person likeness, no party names.
 
 const PROFESSIONS = [
@@ -2302,6 +2302,42 @@ const STORY_LIB = [
       [2,'happy','ও তো রিকশায় বসেই ঘুমিয়ে পড়ে মামা!'],
       [1,'angry','আরে না না, আমি তো চোখ বন্ধ করে গান শুনি!'],
       [-1,'happy','সবার হাসিতে চায়ের দোকান গমগম করে উঠলো।']
+    ]
+  },
+  {
+    key:'bijoy-dibosher-potaka', cat:'দেশপ্রেম', title:'বিজয় দিবসের পতাকা', scene:'schoolfield',
+    chars:[['prof:teacher','শিক্ষক আপা'], ['girl','মিম'], ['boy','রিয়ান']],
+    lines:[
+      [-1,'normal','১৬ই ডিসেম্বর সকালে স্কুল মাঠে লাল-সবুজ পতাকা উড়ছে।'],
+      [1,'happy','আপা, আজ আমাদের বিজয় দিবস, তাই না?'],
+      [0,'love','হ্যাঁ মা, এই দিনে আমরা স্বাধীন দেশ পেয়েছিলাম।'],
+      [2,'surprised','পতাকার লাল বৃত্তটা কেন মাঝখানে একটু সরে আছে?'],
+      [0,'normal','বাতাসে উড়লে যেন ঠিক মাঝখানে দেখায়, সেজন্য।'],
+      [-1,'happy','সবাই মিলে জাতীয় সংগীত গেয়ে উঠলো গর্বভরে।']
+    ]
+  },
+  {
+    key:'shiter-haate-pitha', cat:'গ্রাম', title:'শীতের হাটে পিঠা', scene:'haat',
+    chars:[['mother','মা'], ['boy','সাকিব'], ['oldman','দাদু']],
+    lines:[
+      [-1,'normal','শীতের সকালে গ্রামের হাটে ভাপা পিঠার গন্ধ ছড়িয়ে পড়েছে।'],
+      [1,'happy','মা, ওই দেখো গরম গরম ভাপা পিঠা! খাবো!'],
+      [0,'normal','আগে খেজুরের গুড়টা দেখি, ভালো হলে পিঠাও খাওয়াবো।'],
+      [2,'love','আমার নাতিটার জন্য একটা পিঠা আমার পক্ষ থেকে।'],
+      [1,'surprised','দাদু, আপনি তো সেরা! ধন্যবাদ!'],
+      [-1,'happy','শীতের রোদে বসে তিনজনে পিঠা খেয়ে হাসলো।']
+    ]
+  },
+  {
+    key:'gramer-cricket-match', cat:'খেলা', title:'গ্রামের ক্রিকেট ম্যাচ', scene:'cricket',
+    chars:[['boy','তানভীর'], ['girl','নুসরাত'], ['oldman','আম্পায়ার দাদু']],
+    lines:[
+      [-1,'normal','বিকেলে মাঠে গ্রামের দুই পাড়ার ক্রিকেট ম্যাচ জমে উঠেছে।'],
+      [0,'happy','শেষ বলে ছয় রান লাগবে, আমি পারবোই!'],
+      [1,'surprised','বলটা কিন্তু খুব জোরে আসছে ভাইয়া, সাবধানে!'],
+      [2,'normal','খেলা হবে নিয়ম মেনে, সবাই তৈরি তো?'],
+      [0,'happy','ছক্কা! আমরা জিতে গেছি!'],
+      [-1,'love','হেরে যাওয়া দলও হাসিমুখে হাত মেলালো, এটাই আসল খেলা।']
     ]
   }
 ];
