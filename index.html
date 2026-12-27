@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GolpoMotion CTH PRO v3.1 — বাংলাদেশ সংস্করণ | বাংলা গল্প থেকে কার্টুন ভিডিও</title>
+<title>GolpoMotion CTH PRO v3.2 — বাংলাদেশ সংস্করণ | বাংলা গল্প থেকে কার্টুন ভিডিও</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0b0e1a;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f2f4ff;--mut:#9aa3c7;--acc:#ffb347;--acc2:#ff6b9d;--grn:#3ddc97;--red:#ff5470}
@@ -79,7 +79,7 @@ footer b{color:var(--txt)}
 <header>
   <div>
     <div class="logo"><span class="clap">🎬</span> Golpo<span>Motion</span> CTH <sup>PRO</sup></div>
-    <div class="tag" data-bn="বাংলাদেশ সংস্করণ v3 — সব ফ্রি, কোনো লক নেই • হাজার হাজার চরিত্র বানাও • ২৮টি বাংলাদেশি দৃশ্য • ১৮টি তৈরি গল্প • মাল্টি-সিন • 3D-স্টাইল • 1080p Full HD" data-en="Bangladesh Edition v3 — everything free • create thousands of characters • 28 Bangladesh scenes • 18 ready stories • multi-scene • 3D-style • 1080p Full HD"></div>
+    <div class="tag" data-bn="বাংলাদেশ সংস্করণ v3 — সব ফ্রি, কোনো লক নেই • হাজার হাজার চরিত্র বানাও • ২৮টি বাংলাদেশি দৃশ্য • ২১টি তৈরি গল্প • মাল্টি-সিন • 3D-স্টাইল • 1080p Full HD" data-en="Bangladesh Edition v3 — everything free • create thousands of characters • 28 Bangladesh scenes • 21 ready stories • multi-scene • 3D-style • 1080p Full HD"></div>
   </div>
   <button class="ghost" id="langBtn">EN</button>
 </header>
@@ -282,7 +282,7 @@ footer b{color:var(--txt)}
   <div class="row" id="freeSoundLinks" style="margin-top:8px"></div>
   <p class="note" style="margin-top:8px" data-bn="এই সাইটগুলো থেকে ফ্রি/CC0 সাউন্ড ডাউনলোড করে উপরে আপলোড করলেই তোমার ভিডিওতে ব্যবহার হবে। অ্যাপের ভেতরে ৭৮টা সাউন্ড কোড দিয়েই তৈরি — কোনো কপিরাইট করা অডিও বান্ডল করা হয়নি।" data-en="Download free/CC0 sounds from these sites and upload above to use them in your video. 78 sounds are synthesized in-app — no copyrighted audio is bundled."></p>
 </div>
-<footer>Developer: <b>MEHEBUB HASAN SHIMUL</b> • GolpoMotion CTH PRO v3.1 বাংলাদেশ সংস্করণ • Cyber Team Help</footer>
+<footer>Developer: <b>MEHEBUB HASAN SHIMUL</b> • GolpoMotion CTH PRO v3.2 বাংলাদেশ সংস্করণ • Cyber Team Help</footer>
 </div>
 
 <script>
@@ -2099,7 +2099,7 @@ function frame(now){
 
 /* ===== injected v3-data.fragment.js ===== */
 // GolpoMotion CTH PRO v3 — data fragment (injected into existing script)
-// 18 generic profession presets + 18 ready Bangla story templates.
+// 18 generic profession presets + 21 ready Bangla story templates.
 // All characters are generic/fictional — no real person likeness, no party names.
 
 const PROFESSIONS = [
@@ -2338,6 +2338,42 @@ const STORY_LIB = [
       [2,'normal','খেলা হবে নিয়ম মেনে, সবাই তৈরি তো?'],
       [0,'happy','ছক্কা! আমরা জিতে গেছি!'],
       [-1,'love','হেরে যাওয়া দলও হাসিমুখে হাত মেলালো, এটাই আসল খেলা।']
+    ]
+  },
+  {
+    key:'notun-bochorer-songkolpo', cat:'শিক্ষা', title:'নতুন বছরের সংকল্প', scene:'festival',
+    chars:[['boy','তানভীর'], ['girl','নুসরাত'], ['mother','মা']],
+    lines:[
+      [-1,'normal','নতুন বছরের প্রথম সকালে সবাই বসেছে সংকল্প লিখতে।'],
+      [0,'happy','আমার সংকল্প, প্রতিদিন ভোরে উঠে পড়তে বসবো।'],
+      [1,'normal','আমি ঠিক করেছি, মোবাইল কম, বই বেশি পড়বো।'],
+      [2,'love','সংকল্প ছোট হলেও প্রতিদিন রাখলেই বড় হয়।'],
+      [0,'surprised','তাহলে আজ থেকেই শুরু, কাল থেকে নয়!'],
+      [-1,'happy','নতুন বছর মানেই নতুন করে শুরু করার সাহস।']
+    ]
+  },
+  {
+    key:'khejur-rosher-sokal', cat:'গ্রাম', title:'খেজুর রসের সকাল', scene:'morning',
+    chars:[['oldman','রসওয়ালা দাদু'], ['boy','রফিক'], ['prof:farmer','কৃষক করিম']],
+    lines:[
+      [-1,'normal','শীতের ভোরে কুয়াশা ভেদ করে দাদু নামলেন খেজুর গাছ থেকে।'],
+      [0,'happy','নে রফিক, এক গ্লাস টাটকা খেজুরের রস খেয়ে দেখ।'],
+      [1,'surprised','ওয়াও দাদু, কী মিষ্টি! শীতের সকালের সেরা জিনিস!'],
+      [2,'normal','এই রস দিয়েই আজ গুড় বানানো হবে, সারা গ্রামে যাবে।'],
+      [0,'love','গাছের যত্ন নিলে গাছও আমাদের যত্ন নেয় রে।'],
+      [-1,'happy','কুয়াশার সকালে রসের গ্লাসে সবাই হেসে উঠলো।']
+    ]
+  },
+  {
+    key:'boimelar-prothom-boi', cat:'শিক্ষা', title:'বইমেলার প্রথম বই', scene:'school',
+    chars:[['girl','মিম'], ['prof:teacher','শিক্ষক আপা'], ['boy','রিয়ান']],
+    lines:[
+      [-1,'normal','বইমেলায় এসে মিমের চোখ আটকে গেল রঙিন গল্পের বইয়ে।'],
+      [0,'surprised','আপা, এই বইটা আমি নিজের জমানো টাকায় কিনবো!'],
+      [1,'love','নিজের টাকায় কেনা প্রথম বই সারাজীবন মনে থাকে।'],
+      [2,'happy','আমি কিনেছি ছবির বই, আমরা বদলে বদলে পড়বো।'],
+      [0,'happy','বই পড়লে মাথার ভেতরে নতুন নতুন জগৎ খুলে যায়।'],
+      [-1,'normal','বই হাতে দুই বন্ধু হাসিমুখে বাড়ির পথ ধরলো।']
     ]
   }
 ];
